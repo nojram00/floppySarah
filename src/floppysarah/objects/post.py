@@ -1,6 +1,6 @@
 import pygame
 import random
-from lib.game_object import GameObject
+from floppysarah.lib.game_object import GameObject
 
 class Post(GameObject):
     def __init__(self, x, screen_height, score=0):

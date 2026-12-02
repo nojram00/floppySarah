@@ -1,5 +1,6 @@
 import pygame
-from lib.game_object import GameObject
+from floppysarah.lib.game_object import GameObject
+from pathlib import Path
 
 class Face(GameObject):
     def __init__(self, screen_width, screen_height):
@@ -18,7 +19,8 @@ class Face(GameObject):
         self.invulnerable_timer = 0
         
         # Load and scale the sprite
-        self.sprite = pygame.image.load('assets/sprites/image.png')
+        file_path = Path(__file__).parent.parent / 'assets/sprites/image.png'
+        self.sprite = pygame.image.load(str(file_path))
         self.sprite = pygame.transform.scale(self.sprite, (40, 40))
         self.rect = self.sprite.get_rect()
         self.rect.center = (self.x, self.y)

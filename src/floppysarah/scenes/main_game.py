@@ -1,9 +1,10 @@
 import pygame
 import random
-from lib.scene import Scene
-from objects.face import Face
-from objects.post import Post
-from objects.life import Life
+from floppysarah.lib.scene import Scene
+from floppysarah.objects.face import Face
+from floppysarah.objects.post import Post
+from floppysarah.objects.life import Life
+from pathlib import Path
 
 class MainGame(Scene):
     def __init__(self, screen_width, screen_height):
@@ -29,7 +30,8 @@ class MainGame(Scene):
         self.font = pygame.font.Font(None, 36)
         
         # Load and scale background image
-        self.background_image = pygame.image.load('assets/images/manila.png')
+        file_path = Path(__file__).parent.parent / 'assets/images/manila.png'
+        self.background_image = pygame.image.load(str(file_path))
         self.background_image = pygame.transform.scale(self.background_image, (self.screen_width, self.screen_height))
         
         self.face = Face(self.screen_width, self.screen_height)

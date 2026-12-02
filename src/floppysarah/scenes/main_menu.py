@@ -1,6 +1,6 @@
 import pygame
-from lib.scene import Scene
-from lib.persistence import game_data
+from floppysarah.lib.scene import Scene
+from floppysarah.lib.persistence import game_data
 
 class MainMenu(Scene):
     def __init__(self):

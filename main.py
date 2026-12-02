@@ -1,5 +1,4 @@
-from lib.main import GameEngine
+from floppysarah import main
 
 if __name__ == "__main__":
-    game = GameEngine()
-    game.run()
+    main()

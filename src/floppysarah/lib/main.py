@@ -22,10 +22,10 @@ class GameEngine(GameObject):
         self.running = True
         
         # Initialize scenes
-        from scenes.main_menu import MainMenu
-        from scenes.main_game import MainGame
-        from scenes.pause import Pause
-        from scenes.game_over import GameOver
+        from floppysarah.scenes.main_menu import MainMenu
+        from floppysarah.scenes.main_game import MainGame
+        from floppysarah.scenes.pause import Pause
+        from floppysarah.scenes.game_over import GameOver
         
         self.scenes["main_menu"] = MainMenu()
         self.scenes["main_game"] = MainGame(self.width, self.height)

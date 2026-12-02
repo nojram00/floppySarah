@@ -1,5 +1,5 @@
 import pygame
-from lib.scene import Scene
+from floppysarah.lib.scene import Scene
 
 class Pause(Scene):
     def __init__(self):

@@ -1,5 +1,5 @@
 import pygame
-from lib.game_object import GameObject
+from floppysarah.lib.game_object import GameObject
 
 class Bird(GameObject):
     def __init__(self, screen_width, screen_height):

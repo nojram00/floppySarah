@@ -1,5 +1,5 @@
 import pygame
-from lib.game_object import GameObject
+from floppysarah.lib.game_object import GameObject
 
 class Life(GameObject):
     def __init__(self, x, y):

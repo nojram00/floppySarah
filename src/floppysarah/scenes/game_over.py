@@ -1,5 +1,6 @@
 import pygame
-from lib.scene import Scene
+from floppysarah.lib.scene import Scene
+from pathlib import Path
 
 class GameOver(Scene):
     def __init__(self):
@@ -18,7 +19,8 @@ class GameOver(Scene):
         self.menu_text = pygame.font.Font(None, 36).render("M - Main Menu", True, (255, 255, 255))
         
         # Load and scale background image
-        self.background_image = pygame.image.load('assets/images/court.png')
+        file_path = Path(__file__).parent.parent / 'assets/images/court.png'
+        self.background_image = pygame.image.load(str(file_path))
         self.background_image = pygame.transform.scale(self.background_image, (800, 600))
     
     def draw(self, screen):
